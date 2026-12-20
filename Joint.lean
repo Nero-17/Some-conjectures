@@ -4,6 +4,7 @@ import OMAStatements.S_oeis_a202750
 import Q494.A39H3Full
 import Q494.A39H3Wrapper
 import Q494.Audit
+import Q494.Branch90
 import Q494.CertificateCheck
 import Q494.Coord71Atkin
 import Q494.Coord71Cusps
@@ -246,7 +247,10 @@ import Q494.EtaXUnit
 import Q494.Examples56
 import Q494.FixedField
 import Q494.FixedFieldAbstract
+import Q494.GeneralRoot90
+import Q494.GeneralRoot90Actual
 import Q494.HarmonicPair
+import Q494.Index90
 import Q494.Inert50Actual
 import Q494.Inert50Assembly
 import Q494.Inert50CM
@@ -375,6 +379,7 @@ import Q494.ModularTriangularJoin
 import Q494.ModularVandermonde
 import Q494.Newton
 import Q494.NoTripleRoot
+import Q494.Order90
 import Q494.PBridge
 import Q494.PCert
 import Q494.PChoose
@@ -740,3 +745,23 @@ import Q494.Wronskian
 #print axioms Q494.Modular.sun_order_plus
 #check Q494.Modular.sun_order_minus
 #print axioms Q494.Modular.sun_order_minus
+#check Q494.Modular.branch90_points
+#print axioms Q494.Modular.branch90_points
+#check Q494.Modular.branch90_unique
+#print axioms Q494.Modular.branch90_unique
+#check Q494.Modular.sunU_order_four
+#print axioms Q494.Modular.sunU_order_four
+#check Q494.Modular.sunH_quotient_pole
+#print axioms Q494.Modular.sunH_quotient_pole
+#check Q494.Modular.generalRoot90_actual
+#print axioms Q494.Modular.generalRoot90_actual
+#check Q494.gamma0_ten_index
+#print axioms Q494.gamma0_ten_index
+#check Q494.Modular.coord71_atkin
+#print axioms Q494.Modular.coord71_atkin
+#check Q494.Modular.coord71_expansion
+#print axioms Q494.Modular.coord71_expansion
+#check Q494.examples56_four
+#print axioms Q494.examples56_four
+#check Q494.t3_quotient_formula
+#print axioms Q494.t3_quotient_formula
