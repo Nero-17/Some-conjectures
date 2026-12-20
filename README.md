@@ -1,6 +1,6 @@
 # Sun-Problem-2-11-Q495
 
-Work in progress. This snapshot may contain unverified modules.
+Accepted source snapshot under the external results below.
 The prime number estimates come from RequestProject.PNT at the pinned dependency revision.
 
 Use the pinned Lean toolchain and lake-manifest.json on Linux. Check all inputs and build all modules with the following commands.
