@@ -1,6 +1,6 @@
 # Sun-Problem-A39i-Q494
 
-Work in progress. This snapshot may contain unverified modules.
+Accepted source snapshot under the external results below.
 The modularity and cusp order criteria for eta quotients are explicit hypotheses (Rouse and Webb, p. 2). The divisibility theorem is independent of these criteria.
 
 Use the pinned Lean toolchain and lake-manifest.json on Linux. Check all inputs and build all modules with the following commands.
