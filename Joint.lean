@@ -5,6 +5,23 @@ import Q494.A39H3Full
 import Q494.A39H3Wrapper
 import Q494.Audit
 import Q494.CertificateCheck
+import Q494.Coord71Atkin
+import Q494.Coord71Cusps
+import Q494.Coord71Degree
+import Q494.Coord71Expansion
+import Q494.Coord71Final
+import Q494.Coord71Fricke
+import Q494.Coord71Generate
+import Q494.Coord71Growth
+import Q494.Coord71GrowthOther
+import Q494.Coord71Jet
+import Q494.Coord71JetLimit
+import Q494.Coord71JetPrincipal
+import Q494.Coord71Join
+import Q494.Coord71Order
+import Q494.Coord71Quotient
+import Q494.Coord71Sym
+import Q494.Coord71Trace
 import Q494.Curve50Both
 import Q494.Curve50Cusp
 import Q494.Curve50Eta
@@ -137,6 +154,18 @@ import Q494.DougallOriginal
 import Q494.DougallProduct
 import Q494.DougallRhs
 import Q494.DougallSpecial
+import Q494.Elliptic71
+import Q494.Elliptic71Conj
+import Q494.Elliptic71Cover
+import Q494.Elliptic71Distinct
+import Q494.Elliptic71Eta
+import Q494.Elliptic71Fixed
+import Q494.Elliptic71Join
+import Q494.Elliptic71Orbit
+import Q494.Elliptic71Reduce
+import Q494.Elliptic71Residue
+import Q494.Elliptic71Unique
+import Q494.Elliptic71Values
 import Q494.Eta50Actual
 import Q494.Eta50Analytic
 import Q494.Eta50Coeff
@@ -383,6 +412,16 @@ import Q494.PhiThetaJoin
 import Q494.PhiThetaRatio
 import Q494.PhiThetaSlope
 import Q494.PrimeJoin
+import Q494.Puiseux67Actual
+import Q494.Puiseux67Candidate
+import Q494.Puiseux67Degree
+import Q494.Puiseux67EtaGlobal
+import Q494.Puiseux67Factor
+import Q494.Puiseux67Global
+import Q494.Puiseux67Join
+import Q494.Puiseux67Prime
+import Q494.Puiseux67Rational
+import Q494.Puiseux67Roots
 import Q494.ReflectCentral
 import Q494.ReflectDougall
 import Q494.ReflectFull
@@ -504,6 +543,7 @@ import Q494.SunOrderInv
 import Q494.SunOrderRoot
 import Q494.SunReverse
 import Q494.SunRigidity
+import Q494.SunTable
 import Q494.SunTraceHolo
 import Q494.SunTraceMem
 import Q494.SunTwoPower
@@ -622,6 +662,10 @@ import Q494.Trace50Reduction
 import Q494.Trace50Shift
 import Q494.Trace50Transfer
 import Q494.Trace50Unique
+import Q494.Trace67Actual
+import Q494.Trace67Den
+import Q494.Trace67Integer
+import Q494.Trace67Pole
 import Q494.Transfer56
 import Q494.Transfer56Actual
 import Q494.Transfer56Clear
@@ -634,6 +678,7 @@ import Q494.Transfer56Shape
 import Q494.Transfer56Shift
 import Q494.Transfer56T
 import Q494.TripleRoot
+import Q494.Units64
 import Q494.WMatrixAlgebra
 import Q494.WMatrixCast
 import Q494.WMatrixDegree
@@ -655,3 +700,43 @@ import Q494.Wronskian
 #print axioms Q494.sun_a39_i_unweighted
 #check Q494.V_divisible
 #print axioms Q494.V_divisible
+#check Q494.sun_table
+#print axioms Q494.sun_table
+#check Q494.eta64_param
+#print axioms Q494.eta64_param
+#check Q494.Modular.trace67_actual
+#print axioms Q494.Modular.trace67_actual
+#check Q494.Modular.sun_any_unit_root64
+#print axioms Q494.Modular.sun_any_unit_root64
+#check Q494.KernelCert.certificate_laurent_support
+#print axioms Q494.KernelCert.certificate_laurent_support
+#check Q494.Puiseux67.eta_cubic
+#print axioms Q494.Puiseux67.eta_cubic
+#check Q494.KernelCert.certificate_laurent_identity
+#print axioms Q494.KernelCert.certificate_laurent_identity
+#check Q494.t3_quotient_integer
+#print axioms Q494.t3_quotient_integer
+#check Q494.examples56_prime_table
+#print axioms Q494.examples56_prime_table
+#check Q494.doubleW_of_montoya
+#print axioms Q494.doubleW_of_montoya
+#check Q494.Modular.coord71_actual
+#print axioms Q494.Modular.coord71_actual
+#check Q494.Modular.coord71_h_generates
+#print axioms Q494.Modular.coord71_h_generates
+#check Q494.Modular.coord71_plus_generates
+#print axioms Q494.Modular.coord71_plus_generates
+#check Q494.Modular.coord71_cusp_values
+#print axioms Q494.Modular.coord71_cusp_values
+#check Q494.Modular.coord71_plus_order
+#print axioms Q494.Modular.coord71_plus_order
+#check Q494.Modular.elliptic71_actual
+#print axioms Q494.Modular.elliptic71_actual
+#check Q494.Puiseux67.eta_global_prime
+#print axioms Q494.Puiseux67.eta_global_prime
+#check Q494.Modular.sun_order_zero
+#print axioms Q494.Modular.sun_order_zero
+#check Q494.Modular.sun_order_plus
+#print axioms Q494.Modular.sun_order_plus
+#check Q494.Modular.sun_order_minus
+#print axioms Q494.Modular.sun_order_minus
