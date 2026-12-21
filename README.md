@@ -5,7 +5,7 @@ Our Proof & Department of Mathematics, Imperial College London, United Kingdom
 
 Each title opens the paper as a PDF. The accompanying links lead to the available sources, build instructions, and verification materials.
 
-[Erdős problems](#erdős-problems) · [Arithmetic geometry and dynamics](#arithmetic-geometry-and-dynamics) · [Number theory and combinatorics](#number-theory-and-combinatorics) · [Geometry and analysis](#geometry-and-analysis)
+[Erdős problems](#erdős-problems) · [Sun problems](#sun-problems) · [Arithmetic geometry and dynamics](#arithmetic-geometry-and-dynamics) · [Number theory and combinatorics](#number-theory-and-combinatorics) · [Geometry and analysis](#geometry-and-analysis)
 
 ## Erdős problems
 
@@ -19,6 +19,13 @@ Five papers include Lean 4.36.0 sources and verification logs. Problem #1084 is 
 | [Symmetric sums and products of primes](Erd%C5%91s%20Problem%EF%BC%9A%20Symmetric%20sums%20and%20products%20of%20primes/paper.pdf) | [Lean](Erd%C5%91s%20Problem%EF%BC%9A%20Symmetric%20sums%20and%20products%20of%20primes/Lean) |
 | [The minimum integral of the Lebesgue function](Erd%C5%91s%20Problem%EF%BC%9A%20The%20minimum%20integral%20of%20the%20Lebesgue%20function/paper.pdf) | [Lean](Erd%C5%91s%20Problem%EF%BC%9A%20The%20minimum%20integral%20of%20the%20Lebesgue%20function/Lean) |
 | [The order of consecutive prime gaps](Erd%C5%91s%20Problem%EF%BC%9A%20The%20order%20of%20consecutive%20prime%20gaps/paper.pdf) | [Lean](Erd%C5%91s%20Problem%EF%BC%9A%20The%20order%20of%20consecutive%20prime%20gaps/Lean) |
+
+## Sun problems
+
+| Problem | Paper | Materials |
+| --- | --- | --- |
+| A39(i) (Q494) | [Fourth Powers of Binomial Coefficients at 36](Sun%20Problem%20A39%28i%29%EF%BC%9A%20Fourth%20Powers%20of%20Binomial%20Coefficients%20at%2036/paper.pdf) | [Lean](Sun%20Problem%20A39%28i%29%EF%BC%9A%20Fourth%20Powers%20of%20Binomial%20Coefficients%20at%2036/Lean) · [Build instructions](Sun%20Problem%20A39%28i%29%EF%BC%9A%20Fourth%20Powers%20of%20Binomial%20Coefficients%20at%2036/Lean/README.md) |
+| 2.11 (Q495) | [Prime Counts in Adjacent Intervals](Sun%20Problem%202.11%EF%BC%9A%20Prime%20Counts%20in%20Adjacent%20Intervals/paper.pdf) | [Lean](Sun%20Problem%202.11%EF%BC%9A%20Prime%20Counts%20in%20Adjacent%20Intervals/Lean) · [Build instructions](Sun%20Problem%202.11%EF%BC%9A%20Prime%20Counts%20in%20Adjacent%20Intervals/Lean/README.md) |
 
 ## Arithmetic geometry and dynamics
 
