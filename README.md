@@ -9,7 +9,7 @@ Each title opens the paper as a PDF. The accompanying links lead to the availabl
 
 ## Erdős problems
 
-These six papers also appear in [Our-Erdos-Problems](https://github.com/Nero-17/Our-Erdos-Problems). The five Lean projects include verification logs and use Lean 4.36.0.
+Five papers include Lean 4.36.0 sources and verification logs. Problem #1084 is available as a PDF only.
 
 | Paper | Materials |
 | --- | --- |
