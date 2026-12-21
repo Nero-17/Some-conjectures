@@ -44,6 +44,7 @@ Five papers include Lean 4.36.0 sources and verification logs. Problem #1084 is 
 
 | Paper | Materials |
 | --- | --- |
+| [On the Fujii conjectures](https://arxiv.org/pdf/2611.32862v1) | [Lean 4.28.0](On%20the%20Fujii%20conjectures/Lean) · [Proof status and remaining hypotheses](On%20the%20Fujii%20conjectures/Lean/README.md#proof-status) |
 | [Squares and nonsquares among powerful Smith numbers](Squares%20and%20nonsquares%20among%20powerful%20Smith%20numbers/paper.pdf) | [Lean](Squares%20and%20nonsquares%20among%20powerful%20Smith%20numbers/Lean) |
 | [Counting prime pyramids](Counting%20prime%20pyramids/paper.pdf) | [Lean](Counting%20prime%20pyramids/Lean) |
 | [Rearranging the digits of a fraction](Rearranging%20the%20digits%20of%20a%20fraction/paper.pdf) | [Lean](Rearranging%20the%20digits%20of%20a%20fraction/Lean) |

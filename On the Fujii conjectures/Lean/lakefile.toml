@@ -1,0 +1,17 @@
+name = "fujii_paper"
+version = "0.1.0"
+defaultTargets = ["FujiiPaper"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[require]]
+name = "RequestProject"
+git = "https://github.com/ericlisg/erdos768-lean.git"
+rev = "e46ab245f1e5eb2d1f0b184874c4e32e02ad16c9"
+
+[[lean_lib]]
+name = "FujiiPaper"
+roots = ["Paper", "Sieve", "Convolution", "Laplace", "IntegerSlice", "PrimeConvolution", "IntegerKernels", "Atoms", "CubeCount", "FiniteReversal", "ReversalDensity", "OrderThresholds", "ContactIntegral", "MellinUniqueness", "GammaDilation", "PrimeMellin", "BetaResidues", "BetaReal", "BetaContours", "BetaRightBounds", "BetaGrowth", "DiskZeroCount", "BetaLocalCount", "BetaGoodHeights", "BetaRegularPart", "DiskLogarithm", "BetaReflected", "BetaStrip", "GammaVertical", "HorizontalKernel", "KernelHolomorphic", "KernelBranch", "ShiftRectangle", "WeightedPoles", "RectangleIndex", "FiniteShift", "TruncatedShift", "VerticalIntegral", "InfiniteShift", "ZeroSeries", "KernelInversion", "DirichletInversion", "ShiftIntegration", "ResidueEndpoint", "HigherPowers", "SquareMoments", "SquareCounting", "SquareDerivative", "PrimeRaceFormula", "PhaseRecurrence", "LargeOrder", "SpectralMaximum", "SpectralAveraging", "SpectralContact", "ArithmeticThreshold", "SmallOrder", "PositiveMode", "ExponentContinuity", "FractionalConvolution", "GlobalThreshold", "RaceLaplace", "LaplaceTests", "PeakDetection", "SubunitOrder", "KernelConstruction", "FractionalEuler", "FractionalLimit", "FractionalDensity", "RatioConvolution", "SmallScaleRace", "CountingRace", "MiddleScaleRace", "CountDensity", "CountWindow", "PrimeBits", "CountBlocks", "FirstCountRange", "DivisorTable", "CountCertificate", "BeforeSecondA", "BeforeSecondB", "SecondCountRange", "AfterSecondA", "AfterSecondB", "AfterSecondC", "AfterSecondD", "AfterSecondE", "AfterSecondF", "AfterSecondG", "MillionScaleRace", "EffectiveCubes", "EffectiveMargin", "EffectivePowerPairs", "SquareGamma", "SquareTails", "SquareMass", "EffectiveRaceMargin", "OriginCompensation", "EffectiveContour", "EffectiveGamma"]
