@@ -1,5 +1,4 @@
-import Q473.CountBridge.SmoothReduced
-import Q473.CountBridge.ClosedFibre
+import Q473.Division.ClosedSubgroup
 import Q473.CountBridge.BaseChange
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 

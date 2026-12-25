@@ -1,23 +1,21 @@
-import Q473.Main.OrderTheorem
-import Q473.Main.ColemanBounds
-
+import Q473.Main.GeometricUniformity
 import Q473.DepthBridge.NaturalFamilies
 
 open AlgebraicGeometry CategoryTheory
 namespace Q473.Main
-open Q473.PolarBridge Q473.Variety Q473.ModelBridge
-open Q473.DepthBridge Q473.PrimeBridge
+open Q473.Variety Q473.Division Q473.PolarBridge Q473.ModelBridge
+open Q473.DepthBridge Q473.PrimeBridge Q473.CountBridge Q473.Height
 
 /-- Every geometric endomorphism ring occurs as an actual ground
 endomorphism ring within the enlarged degree bound. -/
 theorem geometric_as_ground (actions : IntegralProductActions)
     {n d : ℕ} (i : FixedDimension n d) :
-    ∃ j : ProductEntry n ((d * 3 ^ ((2*n)^4))),
+    ∃ j : ProductEntry n (endDegree n d),
       Nonempty (↥(geometricEndRing i.val.variety) ≃+* j.variety.NaturalEnd) := by
   obtain ⟨f, hf⟩ := actions i.val.variety
   obtain ⟨F, hfin, _, hdeg, hfix⟩ :=
     geometric_end_field_bound i.val.variety f hf (by simp)
-  have hd : Module.finrank ℚ F ≤ (d * 3 ^ ((2*n)^4)) := by
+  have hd : Module.finrank ℚ F ≤ endDegree n d := by
     rw [← Module.finrank_mul_finrank ℚ i.val.K F]
     rw [i.property] at hdeg
     exact Nat.mul_le_mul i.val.degree hdeg
@@ -46,7 +44,7 @@ theorem geometric_of_ground_coleman (actions : IntegralProductActions)
   apply naturalGeometricColeman_of_geometric
   intro n d _
   choose j iso using fun i : FixedDimension n d => geometric_as_ground actions i
-  obtain ⟨s, hs, cover⟩ := ground n ((d * 3 ^ ((2*n)^4)))
+  obtain ⟨s, hs, cover⟩ := ground n (endDegree n d)
   choose label mem equiv using fun i => cover (j i)
   have fin : (label '' Set.univ).Finite := hs.subset (by
     rintro _ ⟨i, _, rfl⟩

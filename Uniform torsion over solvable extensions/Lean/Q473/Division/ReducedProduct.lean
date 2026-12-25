@@ -1,5 +1,4 @@
-import Q473.CountBridge.SmoothReduced
-import Q473.CountBridge.ClosedFibre
+import Q473.Division.ClosedSubgroup
 import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 

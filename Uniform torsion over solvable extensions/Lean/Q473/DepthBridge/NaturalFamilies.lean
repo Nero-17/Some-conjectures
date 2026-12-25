@@ -5,7 +5,7 @@ import Q473.Main.Coleman
 The same representatives work for every choice of pullback model. -/
 noncomputable section
 open CategoryTheory AlgebraicGeometry Q473.Variety Q473.ModelBridge
-open Q473.Main
+open Q473.Main Q473.CountBridge
 namespace Q473.DepthBridge
 
 def NaturalGeometricColeman : Prop :=
@@ -40,5 +40,22 @@ theorem geometric_of_naturalGeometricColeman (coleman : NaturalGeometricColeman)
   obtain ⟨e⟩ := h P Q
   exact ⟨j,hj,⟨((naturalGeometricRingEquiv P).symm.trans e).trans
     (naturalGeometricRingEquiv Q)⟩⟩
+
+theorem naturalColeman_fixed
+    {target : ∀ (T Z : Scheme.{0}), (Z ⟶ T) → Prop} (lang : LangFor target)
+    (moduli : FixedModuliFor target) {n D : ℕ} (hn : 0 < n)
+    {J : Type 1} (K : J → Type) [∀ i, Field (K i)] [∀ i, NumberField (K i)]
+    (A : ∀ i, AbelianVariety (K i)) (dim : ∀ i, (A i).dim = n)
+    (F : ∀ i, IntermediateField (K i) (AlgebraicClosure (K i)))
+    (fin : ∀ i, FiniteDimensional (K i) (F i)) (deg : ∀ i, Module.finrank ℚ (F i) ≤ D) :
+    ∃ s : Set J, s.Finite ∧ ∀ i, ∃ j ∈ s,
+      ∀ (P : PullbackModel (A i) (baseSpecMap (F i)))
+        (Q : PullbackModel (A j) (baseSpecMap (F j))),
+        Nonempty (P.variety.NaturalEnd ≃+* Q.variety.NaturalEnd) := by
+  obtain ⟨s,hs,cover⟩ := coleman_fixed lang moduli hn K A dim F fin deg
+  refine ⟨s,hs,fun i => ?_⟩
+  obtain ⟨j,hj,⟨e⟩⟩ := cover i
+  exact ⟨j,hj,fun P Q =>
+    ⟨((naturalFieldRingEquiv (F i) P).trans e).trans (naturalFieldRingEquiv (F j) Q).symm⟩⟩
 
 end Q473.DepthBridge

@@ -1,16 +1,10 @@
-import Q473.Main.Coleman
-import Q473.PrimeBridge.Both
-import Q473.DepthBridge.Individual
-import Q473.DepthBridge.QuotientDimension
-import Q473.ModelBridge.Actual
-import Q473.Variety.FieldStatements
 import Q473.Main.GeometricInputs
 
 noncomputable section
 namespace Q473.Main
 open AlgebraicGeometry CategoryTheory
-open Q473.Variety Q473.ModelBridge
-open Q473.DepthBridge Q473.PrimeBridge
+open Q473.Variety Q473.Division Q473.PolarBridge Q473.ModelBridge
+open Q473.DepthBridge Q473.PrimeBridge Q473.CountBridge Q473.Height
 
 /-- Transfer a finite list of geometric endomorphism rings to the
 subfamily without geometric CM factors. Representatives in the smaller

@@ -1,4 +1,3 @@
-import Q473.Variety.Spec
 import Q473.Division.ReducedProduct
 
 /-! Reducedness of the kernel pair for descent along a field extension. -/
