@@ -1,8 +1,10 @@
 # Erdős problem #1084: Contact numbers of congruent balls in high dimensions
 
-## Current revision e1ff3466 · 2026-12-26 12:19 UTC
+## Current revision e1ff3466 · 2026-12-26 14:08 UTC
 
-The revised paper has 93 proof obligations and 6 final verification checks, for a total of 99 items. Each item awaits review against this revision. A completion count for the revised paper is pending.
+The proofs for M30, E07, I06, and FPower have been merged. Work continues on applying the formal argument to arbitrary lists without assuming that they are centered. Two further proof drafts await verification.
+
+The revised paper has 93 proof obligations and 6 final verification checks, for a total of 99 items. Review of the proof obligations is in progress, and all six final checks remain pending.
 
 The new material includes an application of a published optimality result for seven disks, a general polynomial upper bound, and a conditional corollary in dimension five.
 
