@@ -1,6 +1,12 @@
 # Erdős problem #1084: Contact numbers of congruent balls in high dimensions
 
-## Lean formalization progress · 2026-12-26 12:01 UTC
+## Current revision e1ff3466 · 2026-12-26 12:19 UTC
+
+The revised paper has 93 proof obligations and 6 final verification checks, for a total of 99 items. Each item awaits review against this revision. A completion count for the revised paper is pending.
+
+The new material includes an application of a published optimality result for seven disks, a general polynomial upper bound, and a conditional corollary in dimension five.
+
+## Previous revision · 2026-12-26 12:01 UTC
 
 | Scope | Completed |
 | --- | ---: |
