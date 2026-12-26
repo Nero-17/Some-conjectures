@@ -8,6 +8,8 @@ The revised paper has 93 proof obligations and 6 final verification checks, for 
 
 The new material includes an application of a published optimality result for seven disks, a general polynomial upper bound, and a conditional corollary in dimension five.
 
+P15RawCoord and P15RawIndex have four-level event records and root signatures. Formal reconciliation is awaiting a fresh verification window. A complete build has not started, and Q484 is outside this work.
+
 ## Previous revision · 2026-12-26 12:01 UTC
 
 | Scope | Completed |
