@@ -1,11 +1,13 @@
 # Erdős problem #1084: Contact numbers of congruent balls in high dimensions
 
-## Lean formalization progress · 2026-12-26 03:17 UTC
+## Lean formalization progress · 2026-12-26 05:27 UTC
 
-Three parts of the proof compiled together in Lean under explicit hypotheses.
+| Scope | Completed |
+| --- | ---: |
+| Proof obligations in the paper | 80 of 90 |
+| Final verification checks | 0 of 6 |
+| Total | 80 of 96 |
 
-- For the second family, the proof bounds the inner product of vectors with distinct labels and characterizes equality.
-- The localization argument passes to a further subsequence of a strictly increasing subsequence.
-- The mixed-moment estimate bounds the average over varying cells.
+The proof for G16 has been merged. P12 and P15 remain under review and are excluded from the completed count.
 
-The remaining work includes counting neighbors, normalizing the density, and verifying the geometric hypotheses in the applications. Full verification of the paper is pending.
+Earlier work established the inner product bound and equality criterion for distinct labels in the second family, a localization argument by further subsequence extraction, and an average bound for mixed moments over varying cells. These results compiled together under explicit hypotheses.
