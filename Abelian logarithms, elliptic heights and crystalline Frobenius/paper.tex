@@ -28,13 +28,11 @@
 \newcommand{\id}{\mathrm{id}}
 \allowdisplaybreaks
 \title{\textbf{Abelian logarithms, elliptic heights\\and crystalline Frobenius}}
-\author{Ziyu Neroli\\[4pt]
-\small Our Proof \& Imperial College London, United Kingdom}
-\date{December 2026}
-\hypersetup{pdftitle={Abelian logarithms, elliptic heights and crystalline Frobenius},pdfauthor={Ziyu Neroli}}
+\author{}
+\date{}
 \begin{document}
 \maketitle
-\vspace{-1em}
+\vspace{-2.5em}
 \begin{abstract}
 We prove algebraic independence of the coordinates of a marked
 logarithm on a universal vector extension at every finite place
@@ -203,10 +201,6 @@ and the boundary flux lemma of \cite[Theorem~5.8 and Lemma~7.1]{ATG}.
 The proof of Waldschmidt's formula runs through Sections~2--4
 and~9--11, with the arithmetic argument in Section~13.1.
 Sections~6--8 develop the elliptic applications separately.
-
-\par\smallskip\noindent\textit{Formalization.}\enspace
-The formalization is in progress. The accompanying \href{https://github.com/Nero-17/Some-conjectures/tree/main/Abelian\%20logarithms\%2C\%20elliptic\%20heights\%20and\%20crystalline\%20Frobenius/Lean}{Lean sources}
-include the module index and the current build status of each proof file.
 
 \section{The grids and the tensor comparison}\label{comparison}
 
@@ -3326,10 +3320,8 @@ the chosen place. The compositum of their endomorphism period
 fields has transcendence degree between $3s-1$ and $3s$.
 In particular at most one geometric isogeny class at this place
 can fail the prediction of transcendence degree three in
-\cite[Example~5.14]{AF}. At $p=3$, assume in addition that the endomorphism
-periods of a CM reference lift with multiplication by
-$\Q(\sqrt{-3})$ are algebraic, as in \cite[Example~7.1]{AF}.
-Then the transcendence degree is $3s$.
+\cite[Example~5.14]{AF}. At $p=3$ the transcendence degree
+is $3s$.
 \end{theorem}
 \begin{proof}
 Choose a supersingular curve over $\mathbf F_p$ and use that
@@ -3343,8 +3335,12 @@ geometric $p$-torsion. Each kernel lifts in finite \'etale
 torsion after a finite extension. Quotienting the lifts changes
 none of the period fields and provides a common special fibre.
 
-Choose a CM lift by Lemma~\ref{full-lift-lemma}. In general the CM lift contributes
-at most one transcendence degree. Indeed, a quadratic subfield
+Choose a CM lift by Lemma~\ref{full-lift-lemma}. At $p=3$ take
+a curve with CM by $\Q(\sqrt{-3})$ and use its special fibre,
+which has $j=0$. By \cite[I, \S4.6.4 and the end of \S5.3.10]{Andre},
+as recalled in \cite[Example~7.1]{AF}, its endomorphism
+periods are algebraic. In general the CM lift contributes at
+most one transcendence degree. Indeed, a quadratic subfield
 acts by algebraic diagonal matrices in an eigenbasis, and a
 quaternion generator inducing its involution is anti-diagonal
 with a fixed nonzero rational square. The two off-diagonal
@@ -3366,20 +3362,11 @@ $3s$ by Corollary~\ref{many-frames}. Subtracting the possible
 contribution of the CM lift gives the lower bound. Two defective
 classes would contribute at most four in total, whereas the
 bound for $s=2$ is five.
-
-For the last assertion take the reference lift with CM by
-$\Q(\sqrt{-3})$ and use its special fibre, which has $j=0$.
-Under the additional hypothesis of the theorem
-\cite[Example~7.1]{AF}, the endomorphism period field of this
-lift is algebraic over $\overline{\Q}$. Adjoining it leaves the
-transcendence degree unchanged, so the comparison matrices give
-the full lower bound $3s$.
 \end{proof}
 \begin{corollary}
 At a fixed $p$, the implication in \cite[I, Conjecture~5.3.8]{Andre}
 holds outside at most one geometric isogeny class of non-CM
-elliptic curves. At $p=3$ it holds for every such class under
-the additional CM period hypothesis of Theorem~\ref{quaternion}.
+elliptic curves. At $p=3$ it holds without exception.
 \end{corollary}
 \begin{proof}
 Use Andr\'e's Betti structure of \cite[I, \S\S5.3.3--5.3.5]{Andre}.

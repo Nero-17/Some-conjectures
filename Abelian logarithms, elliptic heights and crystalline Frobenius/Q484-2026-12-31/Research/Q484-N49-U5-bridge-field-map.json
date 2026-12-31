@@ -1,0 +1,61 @@
+{
+  "project": "Q484",
+  "bridge_id": "N49-U5-RegisterBasisEquivalence-20261231",
+  "status": "paper_candidate_pending_strict",
+  "source": {
+    "path": "private-inventory-20261230-2lsrah99/source/drafts/nero-fusion/candidates-20261225/shiftu-1229/u5/U5RegisterBasisEquivalence.lean",
+    "sha256": "81cd92664060b4c3e4e8ee9d560778c7296edbab2395251a2b047bc88560ccde",
+    "cardinality": "u5RegisterBasisCard",
+    "theorem": "u5RegisterBasisEquivalence"
+  },
+  "u5_basis_equivalence": [
+    "properOptionIndex",
+    "properCollapsedIndex",
+    "properDegreeIndex",
+    "mappedIndex",
+    "shiftQ",
+    "retainedBoxEquiv",
+    "allowedLabelEquiv",
+    "collapsedEquiv"
+  ],
+  "bridge_fields": [
+    "block_to_wave",
+    "missing_blocks",
+    "retained_waves",
+    "weight",
+    "cost_formula",
+    "rank_formula",
+    "mapping_injective",
+    "mapping_disjoint",
+    "equivalence_scope",
+    "monotonicity_direction",
+    "required_assumptions",
+    "excluded_conclusions",
+    "evidence_paths"
+  ],
+  "required_assumptions": [
+    "finite Block and Wave types",
+    "retained_waves equals total waves minus image of missing_blocks",
+    "mapping is injective or multiplicities are explicit",
+    "weights are nonnegative",
+    "positive_weight_lower_bound only if deriving rank from numerical cost"
+  ],
+  "excluded_conclusions": [
+    "do not infer missing-block count from weighted cost without omega_min",
+    "do not infer exact rank identity unless unit-weight bijection is proved",
+    "do not count candidate as formal coverage before strict receipt and verified consumer"
+  ],
+  "source_hashes": {
+    "n49EmbeddedJetCost": "2d3e8e884eef81adacce9496860bc512b046388cdd8df34fe81513e5ffc5f557",
+    "u5ReadError": "42329d7cb35286aafb804cc74461fb3ee50b96dbea6a19aca7ca48979addba53",
+    "N49RawMinRows": "1c2a0b0e5a0af07014777ee86f337e332140bcc6b0855d0eaf639df165f516f1",
+    "n49SelectedFamilyDefect": "620b000464d6a8f011a5c7f5c754af41059af2c021eb4a9f6e8da2534946bb25"
+  },
+  "current_missing": [
+    "concrete e : Fin (m*s) ≃ Fin m × Fin s",
+    "shared weight and sigma witness",
+    "endpoint and empty-station branches",
+    "N49RawMinRows authoritative import or verified consumer",
+    "strict first-root receipts"
+  ]
+}
