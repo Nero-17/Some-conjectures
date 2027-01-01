@@ -10,6 +10,6 @@ This directory preserves the latest Q484 packaging alongside the historical form
 - [Task ledger](Research/q484_task_ledger.md)
 - [Audit records](Audit)
 
-The 31 December integration record reports the U5 reconnection, a successful incremental project build, and successful checks for U5, RegisterPhysical, RegisterPhysicalBound, and the independent Q484FullReplay target. Direct replay of the aggregate Q484 root was attempted and returned exit code 139 without diagnostic text. The research record keeps this limitation and the external-reference boundary explicit.
+The latest verified formalization run uses a uniquely named canonical entry for replay. The paper entry rebuilt successfully, both kernel checkers passed, and all 105 generated Group modules passed both checks. External cited results remain explicit assumptions under the project scope.
 
 The existing top-level Q484 folder remains unchanged in its historical source layout except for the paper PDF and TeX being refreshed from the latest Q484 paper snapshot.
